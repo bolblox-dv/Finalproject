@@ -1,0 +1,664 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  
+}
+
+body {
+  position: relative;
+  background: rgb(84, 191, 253);
+  background: linear-gradient(
+    360deg,
+    rgba(58, 145, 196, 0.61) 0%,
+    
+    rgba(9, 30, 146, 0.671) 50%
+  );
+  background-repeat: no-repeat;
+}
+nav {
+  display: flex;
+  align-items: center;
+  padding: 10px 20px;
+  background-color: #3b164de1;
+}
+
+nav ul {
+  margin-left: auto;
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #ebeee4cc;
+  font-weight: bold;
+  padding: 10px 15px;
+  border-radius: 5px;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.logo {
+  width: 50px;
+  height: 50px;
+  margin-right: 10px;   
+  margin-left: 20px;
+}
+nav .logotext {
+  color: aqua;
+  font-size: 1.3rem;
+}
+.page {
+ 
+  color: #13072e;
+  text-align: left;
+  padding: 0 4px;
+  min-height: 100vh;
+  transition: background 0.3s, color 0.3s;
+   
+}
+
+/*---------------------------------------------------------------------------------------------*/
+                            /*home*/
+.main-content {
+  display: flex;
+  align-items: center; 
+  justify-content: space-between;
+  padding: 40px 0;
+  margin-bottom: 50px;
+  margin-left: 80px;
+}
+.text-content {
+  max-width: 70%;
+  text-align: center ;
+}
+.text-content h1 {
+  font-size: 2.5rem; 
+  margin-bottom: 10px;
+  text-align: left;
+  margin-top: 0; 
+  font-family: "preconnect";
+}
+
+.text-content p {
+  font-size: 1.2rem;
+  text-align: left; 
+  text-indent: 1.5em;
+    line-height: 1.6;
+}
+.img-1 {
+  width: 40%; 
+  text-align: right; /
+}
+
+.img-1 img {
+    max-width: 90%; 
+    height: auto;
+}
+.page2 {
+    padding: 20px ;
+    margin: 40px;
+    background-color: #2f3972;
+    border: #333 2px solid;
+    border-radius: 20px;
+    text-align: justify;
+    box-shadow: #2f7231 0px 4px 8px;
+    color: inherit;
+}
+.page2 h2 {
+    font-size: 2rem;
+    margin-bottom: 15px;
+    text-align: center;
+}
+.page2 p {
+    line-height: 1.6;
+    margin-bottom: 15px;
+    text-indent: 30px;
+    margin: 10px 20px;
+}
+
+/* adrian */
+
+.rounded-box {
+    background-color: rgba(18, 39, 107, 0.1);
+  backdrop-filter: blur(10px);
+  border: #333 2px solid;
+  border-radius: 20px;
+  box-shadow: #4c8564 0px 4px 12px;
+  width: 70%;
+  height: 320px;
+  margin-left: 15%;
+  margin-right: 15%;
+  color: inherit; /* text inherits page color */
+  transition: background-color 0.3s, border-color 0.3s, color 0.3s; /* smooth dark mode transition */
+}
+
+/* Dark mode for translucent box */
+#darkToggle:checked ~ .page .rounded-box {
+  background-color: rgba(0, 0, 0, 0.3); /* darker translucent background */
+  border-color: rgba(255, 255, 255, 0.2); /* lighter border for contrast */
+}
+
+.rounded-box1 {
+  border: 2px solid rgba(255, 255, 255, 0.3); /* light semi-transparent border */
+  border-radius: 15px;
+  padding: 20px;
+  margin: 20px 0;
+  
+  /* translucent background to blend with page */
+  background-color: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(10px); /* frosted glass effect */
+  
+  color: inherit; /* text inherits page color */
+  transition: background-color 0.3s, border-color 0.3s, color 0.3s; /* smooth dark mode transition */
+}
+
+/* Dark mode for translucent box */
+#darkToggle:checked ~ .page .rounded-box1 {
+  background-color: rgba(0, 0, 0, 0.3); /* darker translucent background */
+  border-color: rgba(255, 255, 255, 0.2); /* lighter border for contrast */
+}
+
+.rounded-box2 {
+  border: 2px solid rgba(255, 255, 255, 0.3); /* light semi-transparent border */
+  border-radius: 15px;
+  padding: 20px;
+  margin: 20px 0;
+  
+  /* translucent background to blend with page */
+  background-color: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(10px); /* frosted glass effect */
+  
+  color: inherit; /* text inherits page color */
+  transition: background-color 0.3s, border-color 0.3s, color 0.3s; /* smooth dark mode transition */
+}
+
+/* Dark mode for translucent box */
+#darkToggle:checked ~ .page .rounded-box2 {
+  background-color: rgba(0, 0, 0, 0.3); /* darker translucent background */
+  border-color: rgba(255, 255, 255, 0.2); /* lighter border for contrast */
+}
+
+.rounded-box3 {
+  border: 2px solid rgba(255, 255, 255, 0.3); /* light semi-transparent border */
+  border-radius: 15px;
+  padding: 20px;
+  margin: 20px 0;
+  
+  /* translucent background to blend with page */
+  background-color: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(10px); /* frosted glass effect */
+  
+  color: inherit; /* text inherits page color */
+  transition: background-color 0.3s, border-color 0.3s, color 0.3s; /* smooth dark mode transition */
+}
+
+/* Dark mode for translucent box */
+#darkToggle:checked ~ .page .rounded-box3 {
+  background-color: rgba(0, 0, 0, 0.3); /* darker translucent background */
+  border-color: rgba(255, 255, 255, 0.2); /* lighter border for contrast */
+}
+
+.rounded-box4 {
+  border: 2px solid rgba(255, 255, 255, 0.3); /* light semi-transparent border */
+  border-radius: 15px;
+  padding: 20px;
+  margin: 20px 0;
+  
+  /* translucent background to blend with page */
+  background-color: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(10px); /* frosted glass effect */
+  
+  color: inherit; /* text inherits page color */
+  transition: background-color 0.3s, border-color 0.3s, color 0.3s; /* smooth dark mode transition */
+}
+
+/* Dark mode for translucent box */
+#darkToggle:checked ~ .page .rounded-box4 {
+  background-color: rgba(0, 0, 0, 0.3); /* darker translucent background */
+  border-color: rgba(255, 255, 255, 0.2); /* lighter border for contrast */
+}
+
+/* ==============================
+   SCROLL-LINK (CLICKABLE TEXT)
+============================== */
+.scroll-link {
+  color: blue;               /* normal link color */
+  text-decoration: underline; /* underline style */
+  cursor: pointer;
+  font-weight: bold;         /* optional emphasis */
+  transition: color 0.3s;
+}
+
+.scroll-link:hover {
+  color: darkblue;           /* hover effect */
+}
+
+/* Dark mode for scroll-link text */
+#darkToggle:checked ~ .page .scroll-link {
+  color: #a8cfff;            /* light blue for dark mode */
+}
+
+/* ==============================
+   SMOOTH SCROLL
+============================== */
+html {
+  scroll-behavior: smooth;
+}
+
+
+.M0 {
+  text-align: center;
+  margin: 20px 20px;
+  font-style: italic;
+  font-size: 1.5rem;
+}
+
+.M2, .M3, .M4 {
+  text-align: center;
+  margin-top: 30px;
+  font-size: 3rem;
+  font-weight: bold;
+}
+
+.M5 {
+  text-align: center;
+  font-size: 1.5rem;
+  margin: 20px 20px;
+}
+
+.M6 {
+  text-align: center;
+  font-size: 1.2rem;
+  margin: 15px 15px;
+  font-style: italic;
+}
+
+.H1, .H2, .H3 {
+  margin-top: 20px;
+  text-align: left;
+  font-size: 3.5rem;
+  font-weight: bold;
+}
+
+.B1, .B2, .B3, .B4, .B5, .B6, .B7, .B8, .B9, .B10, .B11, .B12, .B13, .B14, .B15, .B16, .B17, .B18, .B19{
+  margin-top: 1.5rem;
+  text-align: left;
+  font-size: 1.8rem;
+  font-weight: bold;
+}
+
+.T1, .T2, .T3, .T4, .T5, .T6, .T7, .T8, .T9, .T10, .T11, .T12, .T13, .T14, .T15, .T16, .T17, .T18, .T19, .T20, .T21, .T22, .T23, .T24, .T25, .T26, .T27, .T28{
+  text-align: left;
+  font-size: 1.5rem;
+  margin: 20px 20px;
+}
+
+.list1, .list2, .list3, .list4, .list5, .list6, .list7, .list8, .list9, .list10, .list11, .list12, .list13, .list14, .list15, .list16, .list17, .list18{
+  margin-left: 5rem;
+  font-size: 1.3rem;
+}
+
+.Q1, .Q2, .Q3, .Q4, .Q5, .Q6, .Q7, .Q8, .Q9, .Q10, .Q11, .Q12, .Q13, .Q14, .Q15, .Q16, .Q17{
+  text-align: center;
+  font-size: 1.5rem;
+  margin: 20px 20px;
+  font-style: italic;
+}
+
+
+/* adrian */
+
+/*---------------------------------------------------------------------------------------*/
+.video-container {
+  width: 40%;
+  margin: 0 auto;
+}
+
+.video-container video {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+
+.img1 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 20px;
+  box-shadow: 0 4px 8px rgba(11, 27, 13, 0.589);
+}
+
+.img2 {
+  width: 530px;
+  position: absolute;
+  bottom: 0;
+  right: 10%;
+  margin-top: 10%;
+  box-shadow: 0 4px 8px rgba(11, 27, 13, 0.589);
+}
+.img-1 img:hover {
+  transform:translateX(-20px);
+  transition: transform 1s;
+}
+.img-1 img {
+  box-shadow: 0 4px 8px rgba(11, 27, 13, 0.589);
+  border-top-left-radius: 150px;
+  border-bottom-right-radius: 150px;
+  border-bottom-left-radius: 10px;
+  background-color: rgb(0,0,0,0.123);
+}
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr)); 
+  gap: 50px;
+  align-items: center;       
+  justify-items: center;     
+  max-width: 1100px;         
+  margin: 40px auto 0 auto; 
+  padding: 40px;             
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  background-color: rgba(0,0,0,0.1);
+  box-sizing: border-box;
+}
+
+.grid-container.page2 {
+  background-color: rgba(18, 39, 107, 0.1);
+  backdrop-filter: blur(10px);
+  border: #333 2px solid;
+  border-radius: 20px;
+  box-shadow: #4c8564 0px 4px 12px;
+  
+}
+.grid-container .page2 h2 {
+  font-size: 4rem;
+  line-height: 1.5;
+  text-align: center;
+  margin-bottom: 20px;
+  
+}
+.grid-container .page2  {
+  line-height: 1.6;
+  background-color: rgb(0,0,0,0.1);
+  margin-bottom: 15px;
+  text-indent: 30px;
+}
+.grid-container .page3 p {
+  line-height: 2.5;
+  margin-bottom: 15px;
+  text-indent: 30px;
+ 
+ 
+}
+.grid-container .img-2 img {
+  width: 100%;
+  min-height: 200px;
+  max-height: 300px;
+  max-width: 300px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(11, 27, 13, 0.589);
+}
+
+
+
+
+.grid-container page2{
+  padding: 20px;
+  
+}
+.grid-container .img-2 img:hover {
+  transform: scale(1.05);
+  transition: transform 0.9s;
+}
+.grid-container .page2 img-3{
+  min-width: 100px;
+  min-height: 100px;
+  border-radius: 10px;
+/*-----------------------------------------------------------------*/
+}
+#darkToggle {
+  display: none;
+}
+
+#darkToggle:checked ~ .page{
+  background: linear-gradient(
+    90deg,
+    #023a7ec4 0%,
+    #091b38 50%,
+    #021a36 100%
+  );
+  color: #e6e6e6;
+}
+
+
+.toggle-label {
+  cursor: pointer;
+  display: inline-block;
+  background: #ddd;
+  padding: 15px 20px;
+  border-radius: 50%;
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  border: 2px solid white;
+  color: white;
+  font-size: 1.1rem;
+  transition: 0.3s;
+
+  z-index: 9999;
+}
+
+.toggle-label::after {
+  content: "⏾";
+  color: black;
+}
+
+#darkToggle:checked + .toggle-label {
+  background: black;
+  color: whitesmoke;
+}
+
+#darkToggle:checked + .toggle-label::after {
+  content: " ☀ ";
+  color: whitesmoke;
+}
+
+.page {
+  transition: 0.3s;
+  padding: 20px;
+}
+
+#darkToggle:checked ~ nav {
+  background-color: #0d1117;
+}
+#darkToggle:checked ~ nav ul li a {
+  color: #e6e6e6;
+}
+#darkToggle:checked ~ footer {
+    color: aqua !important; 
+    background-color: transparent !important;
+}
+#darkToggle:checked ~ footer p {
+    background-color: #0d1117 !important; 
+    color: aqua !important;
+}
+
+
+/*-----------------------------------------------------------*/
+footer{
+  margin-top: 0;
+  
+}
+
+footer p{
+  text-align: center;
+  padding: 20px;
+  background-color: #3b164de1;
+  color: #ebeee4cc;
+}
+/*--------------------------------------------------------------------------------------------------------------*/
+                                        /*for about us*/
+
+.box {
+  margin: 20px auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr; 
+  max-width: 1000px; 
+  width: 90%;
+  gap: 20px; 
+  justify-items: center; 
+  justify-content: center; 
+}
+.page .foraboutush1 h1 p{
+  line-height: 2.5;
+  justify-content: center;
+  text-align: center;
+  color: inherit;
+}
+
+.box .threebox {
+  width: 300px; 
+  height: 350px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(11, 27, 13, 0.589);
+  background-color: transparent;
+  perspective: 1000px; 
+}
+.threebox .flip-card-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  text-align: center;
+  transition: transform 0.8s; 
+  transform-style: preserve-3d; 
+}
+.threebox:hover .flip-card-inner {
+  transform: rotateY(180deg);
+}
+.flip-card-front, .flip-card-back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  border-radius: 10px;
+  -webkit-backface-visibility: hidden; /* Hide the back when rotated */
+  backface-visibility: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  box-sizing: border-box;
+}
+.flip-card-front {
+  background-color: #d1e7e9; 
+  color: #13072e;
+}
+
+.flip-card-back {
+  background-color: #3b164de1;
+  color: white;
+  transform: rotateY(180deg); 
+  text-align: left;
+}
+.flip-card-back h2, .flip-card-back p {
+    text-align: center;
+}
+
+.flip-card-front img {
+  width: 250px; 
+  height: 250px;
+  border-radius: 50%; 
+  margin-top: 10px;
+  margin-bottom: 10px;
+  object-fit: cover;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+/*----------------------------------------------------------------------------------------*/
+.foraboutush1{
+  text-align: center;
+  padding: 10px;
+  margin: 10px;
+}
+/*------------------------------------------------------------------------------------*/
+          /*for contacts*/
+
+.contacttext, .hey {
+    text-align: center; 
+    margin: 30px 0; 
+}
+.box-contacts .links {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); 
+    gap: 15px;
+    max-width: 900px;
+    margin: 30px auto; 
+}
+.box-contacts .links .facebook,
+.box-contacts .links .instagram,
+.box-contacts .links .x {
+    padding: 25px; 
+    background-color: #ffffff; 
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); 
+    border-radius: 8px; 
+    border: 1px solid #e0e0e0; 
+    transition: all 0.3s ease-in-out;
+}
+.box-contacts .links a {
+    display: block; 
+    text-decoration: none; 
+    color: #007bff;
+    font-size: 1.1rem; 
+    font-weight: 600; 
+    cursor: pointer;
+}
+.box-contacts .links .facebook:hover,
+.box-contacts .links .instagram:hover,
+.box-contacts .links .x:hover {
+    background-color: #f8f9fa;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15); 
+}
+.hey {
+    display: flex;
+    flex-direction: column; 
+    align-items: center; 
+    padding: 40px 20px;
+    border-top: 1px solid #eee;
+}
+
+.hey h1 {
+    font-size: 1.8rem;
+    color: #333;
+    line-height: 1.2; 
+    margin-bottom: 10px; 
+}
+.hey h2 {
+    font-size: 1.2rem;
+    margin-top: 10px;
+}
+
+.hey img {
+    max-width: 250px; 
+    height: auto;
+    border-radius: 10%; 
+    margin: 20px 0;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); 
+}
+.content img {
+    max-width: 100%;
+    height: auto;
+}
+.box-contacts .links div {
+    display: flex;
+    justify-content: space-between;   
+    align-items: center;              
+}
+
+.box-contacts .links div a {
+    margin-right: 10px;  
+    text-decoration: none;
+    color: #007bff;
+    font-size: 1.1rem;
+    font-weight: 600;
+}
